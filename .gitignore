@@ -1,0 +1,20 @@
+# Everything here is made from the game or built from it. Never publish it.
+/build/
+*.nro
+*.nso
+*.elf
+*.exe
+*.dll
+*.package
+*.spui
+image.bin
+
+# Downloads and what is built from them. Only our own files in third_party/ are kept.
+/third_party/*
+!/third_party/build_vkd3d.sh
+!/third_party/build_vkd3d_gen.py
+!/third_party/vkd3d_port/
+
+/.venv/
+__pycache__/
+*.pyc

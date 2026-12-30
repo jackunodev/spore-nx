@@ -1,0 +1,4 @@
+# Needed for the checks as well (Python 3.11 or later)
+-r requirements.txt
+numpy==2.4.6
+unicorn==2.1.4
