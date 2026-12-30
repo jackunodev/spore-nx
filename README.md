@@ -10,6 +10,9 @@ your PC from your own copy of Spore. The result contains the translated game, so
 
 This is an unofficial fan project, not affiliated with or endorsed by Electronic Arts.
 
+> **No longer maintained.** This repository is archived: there will be no updates, and issues and pull requests are closed.
+> You are welcome to fork it and carry on.
+
 ## Status: beta (0.2.0)
 
 | Part | State |
@@ -110,10 +113,11 @@ press the cross that leaves the editor. The left stick still moves the pointer f
 
 - **"this SporeApp.exe is another version"**: the port uses fixed addresses in the program, so only the version above works.
 - **"not enough memory"**: start the homebrew menu through a game (hold R), not through the album.
-- **Crash**: copy `/switch/sporeport/log.txt` before starting again, and attach it to an issue with what you did last.
+- **Crash**: `/switch/sporeport/log.txt` says what happened. Copy it before starting again. There is no support here, but the log
+  and [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) are the place to start if you want to look for the cause.
 - **Old icon on the console**: delete older `.nro` files of this port, and make a HOME menu shortcut again if you use one.
 
-Never attach game files, `image.bin`, a built `.nro` or anything else from `build/` to an issue or a pull request.
+If you fork this, never publish game files, `image.bin`, a built `.nro` or anything else from `build/`.
 
 ## More
 
